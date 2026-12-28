@@ -2,7 +2,9 @@
 Academic project. SipLoop is a hypothetical brand; all budgets and targets are planning assumptions, not real results.
 
 **Product:** Reusable steel water bottle (750 ml), ₹499
+
 **Concept:** One bottle, refilled daily, instead of buying single-use plastic.
+
 **Duration:** 30 days | **Budget:** ₹30,000
 
 ## Objectives
